@@ -1,0 +1,19 @@
+{
+  "partitioner": "OMUSA",
+  "original_manifest_sha256": "9725e73686a4b815870303c0f4a6ad2e552fb1c570761693d4f1ed6f86c1717d",
+  "partition_capacity": 9,
+  "max_subjobs": 80,
+  "algorithm": {
+    "kind": "density/affinity streaming greedy + safe merge",
+    "complexity": "O(V*K*(Q+K+Ec) + K^2*(V+E)); Python topo queue can add O(V^2)",
+    "operations": "cluster scoring, qubit unions, quotient reachability, merge validation"
+  },
+  "counts": {
+    "train": 2000,
+    "validation": 256,
+    "test": 512,
+    "final": 4096
+  },
+  "training_sha256": "df3e87ed5ac66eab459e99f51f6d1a8ee6f79765b95e2d36f6277f2314ce725f",
+  "final_sha256": "8526ef124f222cc83720fad637d788eb4d51f747e0279154d47b6585d8787e7d"
+}

@@ -1,0 +1,32 @@
+{
+  "OMUSA": {
+    "kind": "density/affinity streaming greedy + safe merge",
+    "complexity": "O(V*K*(Q+K+Ec) + K^2*(V+E+Q) + V log V+E)",
+    "operations": "FIFO topological traversal, cluster scoring, qubit unions, quotient reachability, merge validation"
+  },
+  "CONTIGUOUS": {
+    "kind": "topological next-fit greedy",
+    "complexity": "O(V log V+E+V*Q), including output canonicalization",
+    "operations": "topological traversal and one capacity union per gate"
+  },
+  "LDG": {
+    "kind": "linear deterministic greedy adaptation",
+    "complexity": "O(V*K*(Q+K+Ec)+E)",
+    "operations": "predecessor affinity times free-qubit fraction, capacity and cycle checks"
+  },
+  "HEAVY_EDGE": {
+    "kind": "bounded iterative heavy-edge coarsening",
+    "complexity": "O(R*(E log E+B*(V+E+Q)))",
+    "operations": "weighted quotient edges, sorted candidates, disjoint safe contractions; R rounds, B checks/round"
+  },
+  "METIS": {
+    "kind": "external multilevel graph optimization + DAG repair",
+    "complexity": "METIS multilevel heuristic (no optimality bound); repair O(V*K*(Q+K+Ec)+E)",
+    "operations": "symmetrize weighted gate graph, METIS, capacity/acyclic label fragmentation"
+  },
+  "WBCP": {
+    "kind": "Kaur 2025 window-based quantum allocation + OMUSA adapter",
+    "complexity": "O(V + W*S*(n^2+n*k+I) + V*K*(Q+K+Ec)); S=R*n swap limit/window",
+    "operations": "qubit interaction graphs, bounded exact-size swaps, cut+migration acceptance, acyclic gate grouping"
+  }
+}

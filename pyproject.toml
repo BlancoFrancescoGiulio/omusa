@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "omusa"
+version = "1.0.0"
+description = "Online scheduling of quantum circuits on multi-core quantum processors"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+  "numpy>=2.2,<3", "torch>=2.6,<3", "qiskit>=2.3,<3", "networkx>=3.4,<4",
+  "PyYAML>=6,<7", "matplotlib>=3.9,<4",
+]
+
+[project.optional-dependencies]
+partitioning = ["pymetis==2025.2.2"]
+test = ["pytest>=8,<10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/omusa"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "scripts"]
+
+[tool.black]
+target-version = ["py310"]

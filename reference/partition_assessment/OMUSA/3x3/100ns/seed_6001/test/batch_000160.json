@@ -1,0 +1,794 @@
+{
+  "metrics": {
+    "reward": -0.3703862501059858,
+    "miss_rate": 0.375,
+    "latency_ns": 30251.275844767755,
+    "completed_fraction": 0.875,
+    "communications_per_job": 6.125,
+    "cores_per_job": 6.25
+  },
+  "normal_metrics": {
+    "baseline": "OMUSA",
+    "latency_definition": "response_time",
+    "reward_w_latency": 0.5,
+    "reward_w_deadline": 0.5,
+    "reward_w_stall": 0.0,
+    "scheduling_period_ns": 20000.0,
+    "teledata_cost_ns_per_qubit_hop": 100.0,
+    "deferred_orphan_teledata_enabled": true,
+    "mesh_rows": 3,
+    "mesh_cols": 3,
+    "mesh_size": "3x3",
+    "num_qcores": 9,
+    "core_capacity": 32,
+    "total_effective_capacity": 264,
+    "deadline_tightness": "medium",
+    "trace_path": "runs/partition_assessment/OMUSA/3x3/100ns/seed_6001/test/batch_000160_trace.json",
+    "total_jobs": 8,
+    "offered_jobs": 8,
+    "admitted_jobs": 8,
+    "rejected_jobs": 0,
+    "completed_jobs": 7,
+    "deadline_misses": 3,
+    "deadline_hits": 5,
+    "deadline_evaluated_jobs": 8,
+    "incomplete_admitted_jobs": 0,
+    "admission_rate": 1.0,
+    "rejection_ratio": 0.0,
+    "service_success_ratio": 0.625,
+    "service_failure_ratio": 0.375,
+    "completion_rate": 0.875,
+    "deadline_miss_ratio": 0.375,
+    "deadline_hit_ratio": 0.625,
+    "deadline_miss_ratio_evaluated": 0.375,
+    "deadline_hit_ratio_admitted": 0.625,
+    "avg_response_time": 30251.275844767755,
+    "avg_normalized_latency_ratio": 10.060863739805681,
+    "makespan": 120000.0,
+    "jobs_throughput_per_s": 58333.333333333336,
+    "subjobs_throughput_per_s": 716666.6666666666,
+    "executed_subjobs": 86,
+    "avg_real_latency": 30251.275844767755,
+    "avg_ideal_latency": 11307.857142857143,
+    "avg_arch_ideal_latency": 11392.142857142857,
+    "avg_arch_normalized_latency_ratio": 8.571400037441471,
+    "avg_queue_wait": 107056.83984118726,
+    "avg_stall_time": 34040.71428571428,
+    "avg_intercore_communication_time": 1785.7142857142858,
+    "avg_deadline_slack": 5752.759869517956,
+    "jobs_with_cross_core_pct": 57.142857142857146,
+    "num_tenants": 0,
+    "active_tenants": 0,
+    "tenant_deadline_hit_ratio_mean": 0.0,
+    "tenant_deadline_hit_ratio_std": 0.0,
+    "tenant_deadline_hit_ratio_min": 0.0,
+    "tenant_deadline_hit_ratio_max": 0.0,
+    "tenant_deadline_hit_jain_fairness": 0.0,
+    "per_tenant_deadline_hit_ratio_json": "[]",
+    "avg_physical_qubit_utilization": 0.22072900883838384,
+    "peak_physical_qubit_utilization": 0.9583333333333334,
+    "per_core_utilization_json": "[0.19694027777777778, 0.18007902298850575, 0.5526319444444444, 0.1681939655172414, 0.19955059523809524, 0.16063218390804598, 0.15721944444444444, 0.14608477011494253, 0.21621944444444444]",
+    "per_core_peak_qubits_json": "[27, 36, 30, 27, 27, 27, 27, 27, 30]",
+    "rejected_nominal_oversize": 0,
+    "completed_nominal_oversize": 7,
+    "total_retained_qubit_time": 6165780.0,
+    "avg_retained_qubit_count": 51.3815,
+    "peak_retained_qubit_count": 117,
+    "early_release_event_count": 374,
+    "late_initialization_event_count": 54,
+    "intra_circuit_reuse_event_count": 54,
+    "inter_circuit_reuse_event_count": 6,
+    "avg_scheduler_decision_time_s": 0.0,
+    "p95_scheduler_decision_time_s": 0.0,
+    "max_scheduler_decision_time_s": 0.0,
+    "retained_boundary_qubits_before_transfer": 139,
+    "retention_time_before_transfer": 6165780.0,
+    "num_intercore_transfers": 40,
+    "hop_weighted_intercore_traffic": 147,
+    "total_communication_time": 12500.0,
+    "total_transfer_hop_time": 14700.0,
+    "avg_transfer_latency": 631.4130434782609,
+    "communication_delay": 14700.0,
+    "link_contention_delay": 0.0,
+    "total_cross_core_edges": 40,
+    "total_cross_core_qubits": 82,
+    "avg_cross_core_edges": 5.714285714285714,
+    "avg_cross_core_qubits": 11.714285714285714,
+    "dependent_subjob_pairs": 97,
+    "dependent_subjob_pairs_same_core": 37,
+    "dependent_subjob_pairs_same_core_pct": 0.38144329896907214,
+    "boundary_qubits_transferred": 139,
+    "offered_execution_qubit_time": 872730.0,
+    "trace_arrival_span": 33803.151184346185,
+    "offered_load": 0.09779548174420871,
+    "offered_load_one_core_equivalent": 0.806812724389722,
+    "max_subjobs_per_job_observed": 22,
+    "subjob_limit_violation_jobs": 0
+  },
+  "details": [
+    {
+      "job": 0,
+      "corpus_index": 160,
+      "reward": 0.6679770044691309,
+      "completed": true,
+      "latency_ns": 6420.0,
+      "communications": 5,
+      "cores": [
+        0,
+        1,
+        2
+      ],
+      "placements": [
+        {
+          "subjob": 0,
+          "core": 0,
+          "start": 0.0,
+          "finish": 35.0
+        },
+        {
+          "subjob": 2,
+          "core": 1,
+          "start": 435.0,
+          "finish": 1430.0
+        },
+        {
+          "subjob": 3,
+          "core": 0,
+          "start": 1530.0,
+          "finish": 2525.0
+        },
+        {
+          "subjob": 1,
+          "core": 2,
+          "start": 0.0,
+          "finish": 35.0
+        },
+        {
+          "subjob": 4,
+          "core": 0,
+          "start": 2525.0,
+          "finish": 3725.0
+        },
+        {
+          "subjob": 5,
+          "core": 2,
+          "start": 3925.0,
+          "finish": 5125.0
+        },
+        {
+          "subjob": 6,
+          "core": 2,
+          "start": 5125.0,
+          "finish": 6420.0
+        }
+      ],
+      "arrival_time_ns": 0.0,
+      "relative_deadline_ns": 29577.999999999996
+    },
+    {
+      "job": 1,
+      "corpus_index": 161,
+      "reward": -0.7441630127734266,
+      "completed": true,
+      "latency_ns": 76364.15684600554,
+      "communications": 14,
+      "cores": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "placements": [
+        {
+          "subjob": 1,
+          "core": 8,
+          "start": 20000.0,
+          "finish": 20070.0
+        },
+        {
+          "subjob": 2,
+          "core": 3,
+          "start": 20000.0,
+          "finish": 20070.0
+        },
+        {
+          "subjob": 3,
+          "core": 5,
+          "start": 20000.0,
+          "finish": 20070.0
+        },
+        {
+          "subjob": 4,
+          "core": 7,
+          "start": 20000.0,
+          "finish": 20070.0
+        },
+        {
+          "subjob": 5,
+          "core": 0,
+          "start": 20000.0,
+          "finish": 20070.0
+        },
+        {
+          "subjob": 6,
+          "core": 6,
+          "start": 20660.0,
+          "finish": 20730.0
+        },
+        {
+          "subjob": 7,
+          "core": 4,
+          "start": 20000.0,
+          "finish": 20070.0
+        },
+        {
+          "subjob": 8,
+          "core": 2,
+          "start": 20000.0,
+          "finish": 20070.0
+        },
+        {
+          "subjob": 9,
+          "core": 1,
+          "start": 20000.0,
+          "finish": 20070.0
+        },
+        {
+          "subjob": 0,
+          "core": 6,
+          "start": 20730.0,
+          "finish": 23930.0
+        },
+        {
+          "subjob": 10,
+          "core": 8,
+          "start": 24130.0,
+          "finish": 25760.0
+        },
+        {
+          "subjob": 11,
+          "core": 8,
+          "start": 25760.0,
+          "finish": 28890.0
+        },
+        {
+          "subjob": 12,
+          "core": 3,
+          "start": 29190.0,
+          "finish": 32320.0
+        },
+        {
+          "subjob": 13,
+          "core": 5,
+          "start": 32520.0,
+          "finish": 35650.0
+        },
+        {
+          "subjob": 14,
+          "core": 7,
+          "start": 35850.0,
+          "finish": 38980.0
+        },
+        {
+          "subjob": 15,
+          "core": 0,
+          "start": 39280.0,
+          "finish": 42410.0
+        },
+        {
+          "subjob": 16,
+          "core": 6,
+          "start": 60500.0,
+          "finish": 63630.0
+        },
+        {
+          "subjob": 17,
+          "core": 7,
+          "start": 63730.0,
+          "finish": 66860.0
+        },
+        {
+          "subjob": 18,
+          "core": 4,
+          "start": 66960.0,
+          "finish": 70090.0
+        },
+        {
+          "subjob": 19,
+          "core": 1,
+          "start": 70190.0,
+          "finish": 73320.0
+        },
+        {
+          "subjob": 20,
+          "core": 1,
+          "start": 73320.0,
+          "finish": 76450.0
+        },
+        {
+          "subjob": 21,
+          "core": 7,
+          "start": 76650.0,
+          "finish": 78280.0
+        }
+      ],
+      "arrival_time_ns": 1915.8431539944647,
+      "relative_deadline_ns": 66424.0
+    },
+    {
+      "job": 2,
+      "corpus_index": 162,
+      "reward": -0.20538173871604776,
+      "completed": true,
+      "latency_ns": 18317.942137198752,
+      "communications": 0,
+      "cores": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "placements": [
+        {
+          "subjob": 7,
+          "core": 8,
+          "start": 20000.0,
+          "finish": 20695.0
+        },
+        {
+          "subjob": 8,
+          "core": 3,
+          "start": 20000.0,
+          "finish": 20695.0
+        },
+        {
+          "subjob": 2,
+          "core": 5,
+          "start": 20000.0,
+          "finish": 20730.0
+        },
+        {
+          "subjob": 0,
+          "core": 7,
+          "start": 20000.0,
+          "finish": 20765.0
+        },
+        {
+          "subjob": 1,
+          "core": 0,
+          "start": 20000.0,
+          "finish": 20765.0
+        },
+        {
+          "subjob": 3,
+          "core": 4,
+          "start": 20000.0,
+          "finish": 20765.0
+        },
+        {
+          "subjob": 4,
+          "core": 6,
+          "start": 20000.0,
+          "finish": 20765.0
+        },
+        {
+          "subjob": 5,
+          "core": 2,
+          "start": 20000.0,
+          "finish": 20765.0
+        },
+        {
+          "subjob": 6,
+          "core": 1,
+          "start": 20000.0,
+          "finish": 20765.0
+        },
+        {
+          "subjob": 9,
+          "core": 8,
+          "start": 20000.0,
+          "finish": 20660.0
+        }
+      ],
+      "arrival_time_ns": 2447.057862801249,
+      "relative_deadline_ns": 23879.749999999996
+    },
+    {
+      "job": 3,
+      "corpus_index": 163,
+      "reward": 0.2784284338472613,
+      "completed": true,
+      "latency_ns": 22210.25464597673,
+      "communications": 6,
+      "cores": [
+        0,
+        1,
+        2
+      ],
+      "placements": [
+        {
+          "subjob": 0,
+          "core": 0,
+          "start": 20000.0,
+          "finish": 20035.0
+        },
+        {
+          "subjob": 2,
+          "core": 1,
+          "start": 20235.0,
+          "finish": 21265.0
+        },
+        {
+          "subjob": 3,
+          "core": 0,
+          "start": 21365.0,
+          "finish": 22360.0
+        },
+        {
+          "subjob": 1,
+          "core": 2,
+          "start": 20000.0,
+          "finish": 20035.0
+        },
+        {
+          "subjob": 4,
+          "core": 0,
+          "start": 22360.0,
+          "finish": 23355.0
+        },
+        {
+          "subjob": 5,
+          "core": 0,
+          "start": 23355.0,
+          "finish": 24350.0
+        },
+        {
+          "subjob": 6,
+          "core": 2,
+          "start": 24550.0,
+          "finish": 25545.0
+        },
+        {
+          "subjob": 7,
+          "core": 2,
+          "start": 25545.0,
+          "finish": 27140.0
+        }
+      ],
+      "arrival_time_ns": 4929.745354023271,
+      "relative_deadline_ns": 30635.999999999996
+    },
+    {
+      "job": 4,
+      "corpus_index": 164,
+      "reward": -0.07069956225237156,
+      "completed": true,
+      "latency_ns": 13119.444264150781,
+      "communications": 0,
+      "cores": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "placements": [
+        {
+          "subjob": 7,
+          "core": 6,
+          "start": 20000.0,
+          "finish": 20660.0
+        },
+        {
+          "subjob": 6,
+          "core": 8,
+          "start": 20000.0,
+          "finish": 20695.0
+        },
+        {
+          "subjob": 2,
+          "core": 3,
+          "start": 20000.0,
+          "finish": 20730.0
+        },
+        {
+          "subjob": 5,
+          "core": 5,
+          "start": 20000.0,
+          "finish": 20730.0
+        },
+        {
+          "subjob": 0,
+          "core": 7,
+          "start": 20000.0,
+          "finish": 20765.0
+        },
+        {
+          "subjob": 1,
+          "core": 4,
+          "start": 20000.0,
+          "finish": 20765.0
+        },
+        {
+          "subjob": 3,
+          "core": 1,
+          "start": 20000.0,
+          "finish": 20765.0
+        },
+        {
+          "subjob": 4,
+          "core": 6,
+          "start": 20000.0,
+          "finish": 20765.0
+        }
+      ],
+      "arrival_time_ns": 7645.555735849219,
+      "relative_deadline_ns": 23879.749999999996
+    },
+    {
+      "job": 5,
+      "corpus_index": 165,
+      "reward": -0.1426971021085886,
+      "completed": true,
+      "latency_ns": 15770.098838809266,
+      "communications": 0,
+      "cores": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "placements": [
+        {
+          "subjob": 1,
+          "core": 3,
+          "start": 40000.0,
+          "finish": 40730.0
+        },
+        {
+          "subjob": 0,
+          "core": 5,
+          "start": 40000.0,
+          "finish": 40765.0
+        },
+        {
+          "subjob": 2,
+          "core": 7,
+          "start": 40000.0,
+          "finish": 40765.0
+        },
+        {
+          "subjob": 3,
+          "core": 8,
+          "start": 40000.0,
+          "finish": 40695.0
+        }
+      ],
+      "arrival_time_ns": 24994.901161190734,
+      "relative_deadline_ns": 23879.75
+    },
+    {
+      "job": 6,
+      "corpus_index": 166,
+      "reward": -0.7465540233138442,
+      "completed": true,
+      "latency_ns": 59557.03418123322,
+      "communications": 15,
+      "cores": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "placements": [
+        {
+          "subjob": 0,
+          "core": 2,
+          "start": 40000.0,
+          "finish": 40070.0
+        },
+        {
+          "subjob": 7,
+          "core": 2,
+          "start": 40070.0,
+          "finish": 42070.0
+        },
+        {
+          "subjob": 1,
+          "core": 6,
+          "start": 40000.0,
+          "finish": 40070.0
+        },
+        {
+          "subjob": 8,
+          "core": 5,
+          "start": 42170.0,
+          "finish": 45265.0
+        },
+        {
+          "subjob": 2,
+          "core": 1,
+          "start": 40000.0,
+          "finish": 40070.0
+        },
+        {
+          "subjob": 9,
+          "core": 3,
+          "start": 45465.0,
+          "finish": 48595.0
+        },
+        {
+          "subjob": 3,
+          "core": 8,
+          "start": 40000.0,
+          "finish": 40070.0
+        },
+        {
+          "subjob": 10,
+          "core": 0,
+          "start": 48695.0,
+          "finish": 51825.0
+        },
+        {
+          "subjob": 11,
+          "core": 8,
+          "start": 52225.0,
+          "finish": 55355.0
+        },
+        {
+          "subjob": 4,
+          "core": 7,
+          "start": 40000.0,
+          "finish": 40070.0
+        },
+        {
+          "subjob": 12,
+          "core": 7,
+          "start": 55455.0,
+          "finish": 58585.0
+        },
+        {
+          "subjob": 5,
+          "core": 4,
+          "start": 40000.0,
+          "finish": 40070.0
+        },
+        {
+          "subjob": 13,
+          "core": 7,
+          "start": 58585.0,
+          "finish": 61715.0
+        },
+        {
+          "subjob": 6,
+          "core": 5,
+          "start": 40000.0,
+          "finish": 40070.0
+        },
+        {
+          "subjob": 14,
+          "core": 4,
+          "start": 80600.0,
+          "finish": 83730.0
+        },
+        {
+          "subjob": 15,
+          "core": 5,
+          "start": 83830.0,
+          "finish": 86625.0
+        }
+      ],
+      "arrival_time_ns": 27067.965818766785,
+      "relative_deadline_ns": 53751.0
+    },
+    {
+      "job": 7,
+      "corpus_index": 167,
+      "reward": -2.0,
+      "completed": false,
+      "latency_ns": null,
+      "communications": 9,
+      "cores": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "placements": [
+        {
+          "subjob": 0,
+          "core": 2,
+          "start": 40000.0,
+          "finish": 42435.0
+        },
+        {
+          "subjob": 1,
+          "core": 2,
+          "start": 42435.0,
+          "finish": 44835.0
+        },
+        {
+          "subjob": 2,
+          "core": 3,
+          "start": 52325.0,
+          "finish": 54795.0
+        },
+        {
+          "subjob": 3,
+          "core": 0,
+          "start": 54895.0,
+          "finish": 57295.0
+        },
+        {
+          "subjob": 4,
+          "core": 8,
+          "start": 57695.0,
+          "finish": 60130.0
+        },
+        {
+          "subjob": 5,
+          "core": 6,
+          "start": 80200.0,
+          "finish": 82600.0
+        },
+        {
+          "subjob": 6,
+          "core": 7,
+          "start": 82700.0,
+          "finish": 85100.0
+        },
+        {
+          "subjob": 7,
+          "core": 7,
+          "start": 85100.0,
+          "finish": 89360.0
+        },
+        {
+          "subjob": 8,
+          "core": 7,
+          "start": 89360.0,
+          "finish": 92420.0
+        },
+        {
+          "subjob": 9,
+          "core": 7,
+          "start": 92420.0,
+          "finish": 95480.0
+        },
+        {
+          "subjob": 10,
+          "core": 6,
+          "start": 95580.0,
+          "finish": 98640.0
+        },
+        {
+          "subjob": 11,
+          "core": 0,
+          "start": 98840.0,
+          "finish": 101900.0
+        }
+      ],
+      "arrival_time_ns": 33803.151184346185,
+      "relative_deadline_ns": 70673.25
+    }
+  ]
+}

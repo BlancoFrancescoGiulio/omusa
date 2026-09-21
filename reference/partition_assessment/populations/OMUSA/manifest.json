@@ -1,0 +1,19 @@
+{
+  "partitioner": "OMUSA",
+  "original_manifest_sha256": "d36a688e86318ad0e2ef6c3c02037a9e0dba0e5552d8123e3e46730bb57a2558",
+  "partition_capacity": 9,
+  "max_subjobs": 80,
+  "algorithm": {
+    "kind": "density/affinity streaming greedy + safe merge",
+    "complexity": "O(V*K*(Q+K+Ec) + K^2*(V+E+Q) + V log V+E)",
+    "operations": "FIFO topological traversal, cluster scoring, qubit unions, quotient reachability, merge validation"
+  },
+  "counts": {
+    "train": 256,
+    "validation": 64,
+    "test": 4,
+    "final": 256
+  },
+  "training_sha256": "bd128a7404ba0ffda32364847c7cc3b155c242eeba7b7c8fcfde140d32bf752e",
+  "final_sha256": "f68c6fa764d182ba86bd6e39566ef96194c092d1e6182601ffdbbebb7d98aaed"
+}
